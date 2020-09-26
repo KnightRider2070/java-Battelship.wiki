@@ -13,4 +13,4 @@ This Game Doc is created to give information about the game and the code behind 
 From time to time I will complete the documentation if I have time. So maybe one day every important method is explained.<br>
 On the left sight, you see the table of content with all the nice funky headlines.
 
-**You might wanna start with point one the installation.**
+**You might wanna start with point one the [installation](https://github.com/KnightRider2070/java-Battelship/wiki/1.-Installation).**
