@@ -10,7 +10,7 @@ If you wondered why the hack is Battelship written wrong, it's not, it was inten
 <br>
 <br>
 This Game Doc, is created to give information about the game, and the code behind it. _(HAHA who guessed it)_<br>
-From time to time I will complete the documentation if I have time. So maybe one day, every important method is explained.<br>
+From time to time I will complete the documentation if I have time. So maybe one day, every important method is explained, not completely correct in terms of using the right technical words,but to explain the methods to a beginner or someone that is interested in the topic but can't handle high technical terms.<br>
 On the left sight, you see the table of content with all the nice funky headlines.
 
-**You might wanna start with point one the installation.**
+**You might wanna start with point one the [installation](https://github.com/KnightRider2070/java-Battelship/wiki/1.-Installation).**
